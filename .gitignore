@@ -1,0 +1,7 @@
+benchmarks/librispeech/data/
+*.tar.gz
+*.part
+__pycache__/
+venv/
+.venv/
+benchmarks/librispeech/transcripts/*/_progress.txt
