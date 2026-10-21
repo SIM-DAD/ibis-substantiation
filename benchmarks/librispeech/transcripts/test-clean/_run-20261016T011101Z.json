@@ -1,0 +1,39 @@
+{
+  "split": "test-clean",
+  "started_utc": "2026-10-16T01:11:01.081037+00:00",
+  "finished_utc": "2026-10-16T09:43:41.989344+00:00",
+  "config": {
+    "model": "large-v3-turbo",
+    "device": "cpu",
+    "compute_type": "int8",
+    "cpu_threads": 0,
+    "beam_size": 5,
+    "language": "en",
+    "vad_filter": true
+  },
+  "machine": "Razer Blade 15 Base (Early 2020, RZ09-0328): Intel Core i7-10750H, 6 cores / 12 threads, 32 GB DDR4-2667, Windows 11 Home 26200; inference on CPU (the NVIDIA RTX 2070 Max-Q was not used)",
+  "platform": {
+    "system": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+    "logical_cpus": 12
+  },
+  "versions": {
+    "python": "3.12.10",
+    "faster-whisper": "1.2.1",
+    "ctranslate2": "4.7.1",
+    "av": "15.1.0",
+    "numpy": "2.5.4",
+    "jiwer": "3.1.0"
+  },
+  "utterances_this_run": 2620,
+  "model_load_seconds": 5.36,
+  "audio_seconds": 19452.48,
+  "inference_seconds": 30755.17,
+  "realtime_factor": 0.632,
+  "latency_seconds": {
+    "mean": 11.7386,
+    "median": 11.5384,
+    "p95": 12.5805,
+    "max": 46.1235
+  }
+}

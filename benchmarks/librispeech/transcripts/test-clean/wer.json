@@ -1,0 +1,10 @@
+{
+  "split": "test-clean",
+  "utterances": 2620,
+  "reference_words": 53027,
+  "substitutions": 764,
+  "deletions": 133,
+  "insertions": 102,
+  "wer": 0.018839,
+  "jiwer_wer": 0.018839
+}
